@@ -10,7 +10,6 @@ TWEAK_NAME = CC26Control
 CC26Control_FILES = Tweak.x CC26LayoutManager.m CC26LiquidGlass.m CC26EditOverlay.m
 CC26Control_CFLAGS = -fobjc-arc -Wno-deprecated-declarations -Wno-unused-variable
 CC26Control_FRAMEWORKS = UIKit Foundation CoreGraphics QuartzCore
-CC26Control_PRIVATE_FRAMEWORKS = ControlCenterUI ControlCenterUIKit ControlCenterServices SpringBoardServices
 CC26Control_LIBRARIES = roothide
 
 include $(THEOS_MAKE_PATH)/tweak.mk
