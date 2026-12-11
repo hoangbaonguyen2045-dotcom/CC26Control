@@ -37,6 +37,13 @@
 @property (nonatomic, strong) UIButton *cc26_powerButton;
 @property (nonatomic, strong) UIButton *cc26_addControlPill;
 @property (nonatomic, strong) CC26PageRailView *cc26_pageRail;
+- (void)cc26_setupiOS26Chrome;
+- (void)cc26_updateChromeVisibility;
+- (void)cc26_handleEditTap;
+- (void)cc26_handleBlankLongPress:(UILongPressGestureRecognizer *)gr;
+- (void)cc26_handlePowerHold:(UILongPressGestureRecognizer *)gr;
+- (void)cc26_handlePageSwipe:(UISwipeGestureRecognizer *)swipe;
+- (void)cc26_openControlsGallery;
 @end
 
 @interface SpringBoard : UIApplication
