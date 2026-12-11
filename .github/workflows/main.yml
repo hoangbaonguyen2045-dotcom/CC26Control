@@ -5,9 +5,14 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Setup Roothide Theos
+      - name: Install Dependencies
+        run: brew install ldid dpkg
+      - name: Setup Roothide Theos & SDK
         run: |
-          bash -c "$(curl -fsSL https://raw.githubusercontent.com/roothide/theos/master/bin/install-theos)"
+          git clone --recursive --depth=1 https://github.com/roothide/theos.git $HOME/theos
+          git clone --depth=1 https://github.com/theos/sdks.git /tmp/sdks
+          mkdir -p $HOME/theos/sdks
+          cp -r /tmp/sdks/iPhoneOS16.5.sdk $HOME/theos/sdks/
           echo "THEOS=$HOME/theos" >> $GITHUB_ENV
       - name: Build Package
         run: |
