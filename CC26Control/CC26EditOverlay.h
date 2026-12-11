@@ -16,6 +16,7 @@ NS_ASSUME_NONNULL_BEGIN
 @property (nonatomic, copy) void (^onRemove)(NSString *identifier);
 @property (nonatomic, copy) void (^onResizeGesture)(NSString *identifier, UIPanGestureRecognizer *pan);
 @property (nonatomic, copy) void (^onDragGesture)(NSString *identifier, UIPanGestureRecognizer *pan);
+- (instancetype)initWithFrame:(CGRect)frame moduleIdentifier:(NSString *)identifier;
 - (void)setEditing:(BOOL)editing animated:(BOOL)animated;
 @end
 
