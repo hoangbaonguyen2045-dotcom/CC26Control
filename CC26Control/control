@@ -1,0 +1,10 @@
+Package: com.cc26.control
+Name: CC26Control
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Mang giao diện Liquid Glass và khả năng tùy chỉnh Control Center của iOS 26 lên iOS 16 (Roothide).
+Maintainer: Developer
+Author: Developer
+Section: Tweaks
+Depends: mobilesubstrate | ellekit, preferenceloader
+Firmware: >= 16.0, << 17.0

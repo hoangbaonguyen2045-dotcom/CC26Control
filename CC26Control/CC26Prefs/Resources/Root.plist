@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>CC26Control (iOS 26 Style)</string>
+			<key>footerText</key>
+			<string>Nhấn nút + ở góc trên trái hoặc nhấn giữ vùng trống trong Control Center để vào chế độ chỉnh sửa.</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.cc26.control</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>Bật CC26Control</string>
+			<key>PostNotification</key>
+			<string>com.cc26.control/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.cc26.control</string>
+			<key>key</key>
+			<string>circularIcons</string>
+			<key>label</key>
+			<string>Nút tròn 1x1 (iOS 26)</string>
+			<key>PostNotification</key>
+			<string>com.cc26.control/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.cc26.control</string>
+			<key>key</key>
+			<string>showPowerButton</string>
+			<key>label</key>
+			<string>Nút Nguồn góc trên phải</string>
+			<key>PostNotification</key>
+			<string>com.cc26.control/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.cc26.control</string>
+			<key>key</key>
+			<string>multiPageEnabled</string>
+			<key>label</key>
+			<string>Nhiều trang &amp; thanh cuộn phải</string>
+			<key>PostNotification</key>
+			<string>com.cc26.control/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>default</key>
+			<true/>
+			<key>defaults</key>
+			<string>com.cc26.control</string>
+			<key>key</key>
+			<string>enableMotion</string>
+			<key>label</key>
+			<string>Hiệu ứng nghiêng Liquid Glass</string>
+			<key>PostNotification</key>
+			<string>com.cc26.control/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>Độ đậm Liquid Glass</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSliderCell</string>
+			<key>default</key>
+			<real>0.9</real>
+			<key>defaults</key>
+			<string>com.cc26.control</string>
+			<key>key</key>
+			<string>glassIntensity</string>
+			<key>min</key>
+			<real>0.2</real>
+			<key>max</key>
+			<real>1.0</real>
+			<key>showValue</key>
+			<true/>
+			<key>PostNotification</key>
+			<string>com.cc26.control/ReloadPrefs</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>resetLayout:</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Đặt lại bố cục mặc định</string>
+		</dict>
+		<dict>
+			<key>action</key>
+			<string>respring:</string>
+			<key>cell</key>
+			<string>PSButtonCell</string>
+			<key>label</key>
+			<string>Respring</string>
+		</dict>
+	</array>
+	<key>title</key>
+	<string>CC26Control</string>
+</dict>
+</plist>
