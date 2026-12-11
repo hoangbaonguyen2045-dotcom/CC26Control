@@ -1,0 +1,19 @@
+name: Build Roothide Deb
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Setup Roothide Theos
+        run: |
+          bash -c "$(curl -fsSL https://raw.githubusercontent.com/roothide/theos/master/bin/install-theos)"
+          echo "THEOS=$HOME/theos" >> $GITHUB_ENV
+      - name: Build Package
+        run: |
+          cd CC26Control
+          make clean package FINALPACKAGE=1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CC26Control-deb
+          path: CC26Control/packages/*.deb
