@@ -8,8 +8,8 @@ BUNDLE_NAME = CC26Prefs
 
 CC26Prefs_FILES = CC26RootListController.m
 CC26Prefs_FRAMEWORKS = UIKit Foundation
-CC26Prefs_PRIVATE_FRAMEWORKS = Preferences
 CC26Prefs_LIBRARIES = roothide
+CC26Prefs_LDFLAGS = -Wl,-undefined,dynamic_lookup
 CC26Prefs_INSTALL_PATH = /Library/PreferenceBundles
 CC26Prefs_CFLAGS = -fobjc-arc
 
